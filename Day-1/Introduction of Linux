@@ -1,4 +1,4 @@
-Linux is a free and open-source operating syatem that manages computer hardware and software resources.
+Linux is a free and open-source operating system that manages computer hardware and software resources.
 It was created by Linus Torvalds in 1991
 It is widely used in servers, cloud computing, embedded systems, super computers and personal computers.
 
@@ -20,7 +20,7 @@ Linux Distributions (Distros)
 
 Basic Linux Architecture
 
-Kernal : Core component that interacts with hardware
+Kernel : Core component that interacts with hardware
 Shell : Command-line interface 
 System Utilities : Tools and commands for administration
 Applications : Software such as browsers, editors, and databases
